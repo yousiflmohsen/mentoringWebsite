@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Mentoring & Tutoring</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <h1>AcademicEdge</h1>
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-badge">🎓 Trusted by 100+ Students</span>
+                <h2>Transform Your Academic Journey</h2>
+                <p>Personalized mentoring and tutoring that delivers real results</p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">3.2+</span>
+                        <span class="stat-label">Avg GPA Increase</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">95%</span>
+                        <span class="stat-label">Success Rate</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-label">Hours Taught</span>
+                    </div>
+                </div>
+                <a href="contact.html" class="cta-button">Start Your Success Story</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="success-stories">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Success Stories</span>
+                <h2>Real Students, Real Results</h2>
+                <p>See how personalized mentoring transformed their academic careers</p>
+            </div>
+            <div class="slideshow">
+                <div class="slide active">
+                    <img src="images/student1.jpg" alt="Student 1">
+                    <div class="slide-content">
+                        <div class="quote-icon">"</div>
+                        <h3>Sarah Johnson</h3>
+                        <p class="major">Computer Science Major</p>
+                        <p class="testimonial">"Improved my GPA from 2.8 to 3.7 in one semester. The personalized tutoring made all the difference!"</p>
+                        <div class="rating">⭐⭐⭐⭐⭐</div>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="images/student2.jpg" alt="Student 2">
+                    <div class="slide-content">
+                        <div class="quote-icon">"</div>
+                        <h3>Marcus Williams</h3>
+                        <p class="major">Business Administration</p>
+                        <p class="testimonial">"The mentoring helped me develop study habits that transformed my academic performance."</p>
+                        <div class="rating">⭐⭐⭐⭐⭐</div>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="images/student3.jpg" alt="Student 3">
+                    <div class="slide-content">
+                        <div class="quote-icon">"</div>
+                        <h3>Emily Chen</h3>
+                        <p class="major">Biology Major</p>
+                        <p class="testimonial">"Got accepted into my dream graduate program thanks to the writing support and guidance."</p>
+                        <div class="rating">⭐⭐⭐⭐⭐</div>
+                    </div>
+                </div>
+                <button class="prev" onclick="changeSlide(-1)">❮</button>
+                <button class="next" onclick="changeSlide(1)">❯</button>
+            </div>
+            <div class="dots">
+                <span class="dot active" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+                <span class="dot" onclick="currentSlide(3)"></span>
+            </div>
+        </div>
+    </section>
+
+    <section class="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">What We Offer</span>
+                <h2>Comprehensive Academic Support</h2>
+            </div>
+            <div class="service-grid">
+                <div class="service-card">
+                    <div class="service-icon">📚</div>
+                    <h3>Subject Tutoring</h3>
+                    <p>One-on-one tutoring in STEM, humanities, business, and more</p>
+                    <a href="pricing.html" class="service-link">Learn More →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎯</div>
+                    <h3>Academic Mentoring</h3>
+                    <p>Guidance on study strategies, time management, and goal setting</p>
+                    <a href="pricing.html" class="service-link">Learn More →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">✍️</div>
+                    <h3>Writing Support</h3>
+                    <p>Essay editing, research paper assistance, and writing workshops</p>
+                    <a href="pricing.html" class="service-link">Learn More →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📊</div>
+                    <h3>Exam Prep</h3>
+                    <p>Targeted preparation for midterms, finals, and standardized tests</p>
+                    <a href="pricing.html" class="service-link">Learn More →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 AcademicEdge. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
